@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Message Saver</string>
+    <string name="enter_message">Enter your message</string>
+    <string name="save_message">Save Message</string>
+    <string name="saved_message_label">Last Saved Message:</string>
+    <string name="no_message">No message saved yet.</string>
+    <string name="message_hint">Type message here…</string>
+</resources>
